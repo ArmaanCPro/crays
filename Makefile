@@ -11,7 +11,7 @@ SDL_LIBS := $(shell pkg-config --libs sdl2)
 CC = gcc
 
 # Define C standard flags (e.g., -std=c11 for modern C)
-CFLAGS = -std=c23 -lm -Wall -Wextra -pedantic -Werror $(SDL_CFLAGS)
+CFLAGS = -O3 -s -std=c23 -lm -Wall -Wextra -pedantic -Werror $(SDL_CFLAGS)
 
 # Define Linker flags
 LDFLAGS = $(SDL_LIBS)
